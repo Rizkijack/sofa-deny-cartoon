@@ -451,8 +451,7 @@ def draw_balloon(cv):
     tail = [(cx + 28, cy + ry - 14), (cx + 44, cy + ry - 4), (cx + 70, 362), (cx + 48, 366)]
     cv.polygon(tail, CREAM)
     cv.stroke(tail + [tail[0]], 4, INK)
-    cv.ellipse(cx, cy, rx, ry, CREAM, 0.0)
-    # re-draw outline only
+    # outline of the balloon, drawn last so the tail joins it cleanly
     pts = [(cx + rx * math.cos(2 * math.pi * i / 60), cy + ry * math.sin(2 * math.pi * i / 60)) for i in range(60)]
     cv.outline(pts, 5, INK)
     s1, s2 = 'SOFA?', 'NEVER SEEN IT.'

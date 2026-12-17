@@ -1,0 +1,15 @@
+# rendered output
+/output/
+out/
+_scratch/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# never commit keys or credentials
+*makefun-keypair*.json
+wallet*.json
+credentials
+.env
